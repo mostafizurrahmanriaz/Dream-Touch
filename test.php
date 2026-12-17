@@ -1,0 +1,1 @@
+<div style="text-align: center;"><span>No notification</span></div>
